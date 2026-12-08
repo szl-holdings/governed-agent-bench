@@ -1,0 +1,13 @@
+{
+  "dataset_repository": "SZLHOLDINGS/governed-agent-bench",
+  "dataset_revision": "8fd77eab6f1be95de821664e8a1aa73eb21490a9",
+  "evidence_labels": {
+    "corpus": "SAMPLE",
+    "cryptographic_verification": false,
+    "receipt_verification": "STRUCTURE_ONLY",
+    "score": "COMPUTED"
+  },
+  "managed_by": "szl-holdings/a11oy:benchmarks/governed-agent-bench",
+  "schema_version": "szl.governed-agent-bench-space-publication.v1",
+  "source_revision": "8b571eb7ea85f43f82214db9067ab5f50811022c"
+}

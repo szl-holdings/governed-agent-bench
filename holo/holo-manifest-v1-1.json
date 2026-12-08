@@ -1,0 +1,29 @@
+{
+ "artifacts": [
+  ".gitattributes",
+  "LICENSE",
+  "README.md",
+  "app.py",
+  "bench.css",
+  "leaderboard.json",
+  "native_presentation.py",
+  "publication-manifest.json",
+  "publication.json",
+  "requirements.txt",
+  "results",
+  "results/reference-conformance.json",
+  "szl",
+  "szl/PROJECTION.json",
+  "szl/SOURCE.json",
+  "szl/szl-icon-32.svg",
+  "szl/szl-orbit-holo.svg",
+  "szl/szl-tokens.css"
+ ],
+ "generated_utc": "2026-11-26T23:33:00Z",
+ "head": "192268d97a4157ae20d175724ee652c4f339d596",
+ "kind": "space",
+ "renderer": "device stdlib fibonacci-axon v11",
+ "repo": "SZLHOLDINGS/governed-agent-bench",
+ "schema": "szl-holo-card/v1.1-ds-sp",
+ "sig_namespace": "file"
+}
