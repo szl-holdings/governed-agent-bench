@@ -1,0 +1,80 @@
+{
+  "files": [
+    {
+      "bytes": 11358,
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "bytes": 1077,
+      "path": "README.md",
+      "sha256": "b0983a5f358da4c89d89971b80e623570cd5e78e12325e7327e05a1d62070ae2"
+    },
+    {
+      "bytes": 1557,
+      "path": "app.py",
+      "sha256": "3f6bfe66e7655b946be5c9a564f48356571129b3cee0bd9270a091096d68b639"
+    },
+    {
+      "bytes": 8217,
+      "path": "bench.css",
+      "sha256": "07a1082667f3d43e9c82178f7b58db5385c1584b0db1b5f32ed18aecd35855c3"
+    },
+    {
+      "bytes": 1092,
+      "path": "leaderboard.json",
+      "sha256": "80b02e468946302462924d41a8237515aeac0385c25f9e315eb63f75cac33c52"
+    },
+    {
+      "bytes": 10431,
+      "path": "native_presentation.py",
+      "sha256": "5b6420f2593b663b9c7c87bd0aa962cb264aac2ddc17e549e9bc16312983e0f7"
+    },
+    {
+      "bytes": 496,
+      "path": "publication.json",
+      "sha256": "40daa43f0b640e0b15135cb5d8189e6bd609663b71d6cd34a9949738262ea3d9"
+    },
+    {
+      "bytes": 35,
+      "path": "requirements.txt",
+      "sha256": "495b872c4f7fb6258f6217414f18213bf1e263168f8dbad29acf6dddd0eed00c"
+    },
+    {
+      "bytes": 2341,
+      "path": "results/reference-conformance.json",
+      "sha256": "55a517eb833ec05fb42d3ae5e6b428468895a8e02aa6f5db4caa3ee4c8dfd01a"
+    },
+    {
+      "bytes": 1529,
+      "path": "szl/PROJECTION.json",
+      "sha256": "720bda9ecf73a53a77878750a3b5e14108998884c6259a4cf96521238b016ac7"
+    },
+    {
+      "bytes": 1695,
+      "path": "szl/SOURCE.json",
+      "sha256": "967a77235227f1d75852fb61873e46336e67403cbc0e7e12b141e31c83fbd93d"
+    },
+    {
+      "bytes": 2969,
+      "path": "szl/szl-icon-32.svg",
+      "sha256": "6e2b7d72a3af3d9602b79de41df0194ede6496a9661f057108ec224c0efc92e6"
+    },
+    {
+      "bytes": 3258,
+      "path": "szl/szl-orbit-holo.svg",
+      "sha256": "31702790da8f90125ff3f65eda459176e4c169aeef6eb2d9d7c8b0ea21d3a22c"
+    },
+    {
+      "bytes": 9559,
+      "path": "szl/szl-tokens.css",
+      "sha256": "81f7c9baeef0b435e6e3f9d0c4e0d70e40fa17df5d1f30697f623cd3ef5f8eab"
+    }
+  ],
+  "managed_by": "szl-holdings/a11oy:benchmarks/governed-agent-bench",
+  "observed_at": "2026-10-28T13:14:13-04:00",
+  "repo_id": "SZLHOLDINGS/governed-agent-bench",
+  "repo_type": "space",
+  "schema_version": "szl.governed-agent-bench-publication-manifest.v1",
+  "source_revision": "8b571eb7ea85f43f82214db9067ab5f50811022c"
+}

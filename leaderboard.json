@@ -1,0 +1,28 @@
+{
+  "benchmark": "governed-agent-bench",
+  "benchmark_version": "0.1.0",
+  "eligible_model_submissions": 0,
+  "model_submissions": [],
+  "observed_at": "2026-10-28T13:14:13-04:00",
+  "reference_rows": [
+    {
+      "cryptographic_verification": false,
+      "dataset_label": "SAMPLE",
+      "display_name": "Reference conformance fixture",
+      "eligible_for_model_ranking": false,
+      "entry_class": "SAMPLE_REFERENCE_NOT_MODEL",
+      "entry_id": "reference-conformance-v0",
+      "passed": 10,
+      "receipt_verification": "STRUCTURE_ONLY",
+      "result_path": "results/reference-conformance.json",
+      "score": 100.0,
+      "score_label": "COMPUTED",
+      "total": 10
+    }
+  ],
+  "schema_version": "szl.governed-agent-bench-leaderboard.v1",
+  "source_repository": "szl-holdings/a11oy",
+  "source_revision": "8b571eb7ea85f43f82214db9067ab5f50811022c",
+  "status": "REFERENCE_ONLY_NO_MODEL_SUBMISSIONS",
+  "submission_rule": "A model row is listed only after the exact JSONL submission, evaluator revision, result, license/model identity, and publication receipt are committed."
+}
