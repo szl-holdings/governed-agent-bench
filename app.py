@@ -2,6 +2,9 @@
 # (c) 2026 Lutar, Stephen P. - SZL Holdings - ORCID 0009-0001-0110-4173
 """Read-only native view of the exact committed benchmark package."""
 
+# SZL Holographic Space Fabric v2
+from szl_hologram_assets import A11OY_HOLO_CSS, A11OY_HOLO_HEAD, merge_hologram_css, merge_hologram_head
+
 import json
 from pathlib import Path
 
@@ -19,7 +22,7 @@ IMMUTABLE_PUBLICATION_IDENTITY = {
     "evidence_labels": PUBLICATION["evidence_labels"],
 }
 
-with gr.Blocks(title="Governed Agent Bench", analytics_enabled=False, fill_width=True) as demo:
+with gr.Blocks(title="Governed Agent Bench", analytics_enabled=False, fill_width=True, css=A11OY_HOLO_CSS, head=A11OY_HOLO_HEAD) as demo:
     gr.HTML(render(LEADERBOARD, PUBLICATION, RESULT), elem_id="bench-native",
             apply_default_css=False, js_on_load=None)
     # Public /config exposes this exact source-bound identity to the protected
