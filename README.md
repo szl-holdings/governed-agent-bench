@@ -2,10 +2,22 @@
 
 Operational GitHub-side source mirror of the Hugging Face Space [SZLHOLDINGS/governed-agent-bench](https://huggingface.co/spaces/SZLHOLDINGS/governed-agent-bench), wired by the estate wiring lap on 2026-12-08. This repo carries the Space frontend, backend and Dockerfile so the app builds and runs from GitHub, aligned with the live Space.
 
+## Scope and data boundary
+
+The repository is an operational GitHub-side source mirror of the Hugging Face Space and carries the Space frontend, backend and Dockerfile. The Space renders only committed benchmark output. Non-clinical status, acceptance of PHI or patient data, and synthetic-only status are UNKNOWN because the excerpt does not state them.
+
 ## Run it
 
 - ```bash
 docker build -t governed-agent-bench . && docker run -p 7860:7860 governed-agent-bench
+## What this is NOT
+
+- The Space does not call a model.
+- The Space does not mint a score.
+- The Space does not upgrade a `SAMPLE` or `COMPUTED` result into a verified production claim.
+- The Space renders only committed benchmark output.
+- Skipped binaries remain on the Space rather than being replaced with fabricated content in the GitHub mirror.
+
 ```
 - Live instance: https://huggingface.co/spaces/SZLHOLDINGS/governed-agent-bench
 
